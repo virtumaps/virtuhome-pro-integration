@@ -46,7 +46,7 @@ How it works and what an extension may do in Home Assistant: [docs/ARCHITECTURE.
 
 ## Support
 
-Licence keys and extensions: info@virtumaps.com, answered within 2 working days. Problems with this
+Licence keys and extensions: info@virtumaps.com, answered within 5 working days. Problems with this
 integration: [issues](https://github.com/virtumaps/virtuhome-pro-integration/issues), with
 Settings → Devices & services → VirtuHome Pro → ⋮ → **Download diagnostics** attached (it has no
 licence key or token).
