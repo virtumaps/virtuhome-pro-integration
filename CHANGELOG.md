@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.2
 
 - Extras no longer says extensions are only for VirtuMaps installation clients: until the shop
   opens it says they go on sale soon. The README says where the prices, terms and refunds are.
