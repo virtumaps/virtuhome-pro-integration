@@ -1,11 +1,12 @@
 # VirtuHome Pro
 
 Extensions for [VirtuHome](https://github.com/virtumaps/virtuhome), the live 3D home for Home
-Assistant: **Energy**, **Security**, **Household**, **Wall Tablet** and **Network**. This
+Assistant: **Energy**, **Security**, **Household**, **Wall Tablet** and **Device health**. This
 integration takes your licence key (or starts a free trial), downloads the extensions it unlocks,
 checks their signatures, keeps them working offline, and hands them to VirtuHome.
 
-VirtuMaps' extensions are currently available to VirtuMaps installation clients.
+The extensions are paid add-ons from VirtuMaps, and each one can be tried free for 14 days first.
+Prices, licence terms and refunds: [virtumaps.com/virtuhome](https://virtumaps.com/virtuhome/#add-ons).
 
 ## Install
 
@@ -45,7 +46,7 @@ How it works and what an extension may do in Home Assistant: [docs/ARCHITECTURE.
 
 ## Support
 
-Installation clients: the contact you were given, or info@virtumaps.com. Problems with this
+Licence keys and extensions: info@virtumaps.com, answered within 5 working days. Problems with this
 integration: [issues](https://github.com/virtumaps/virtuhome-pro-integration/issues), with
 Settings → Devices & services → VirtuHome Pro → ⋮ → **Download diagnostics** attached (it has no
 licence key or token).

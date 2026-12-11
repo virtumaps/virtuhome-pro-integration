@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Extras no longer says extensions are only for VirtuMaps installation clients: until the shop
+  opens it says they go on sale soon. The README says where the prices, terms and refunds are.
+
 ## 1.0.1
 
 - Installs from a zip attached to each release, so HACS shows how often it has been downloaded.
